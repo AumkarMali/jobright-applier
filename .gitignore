@@ -1,0 +1,28 @@
+# Secrets and personal files: never commit these
+.env
+profile.md
+base_resume.md
+personal/
+*.bak
+gui.lock
+answers.json
+transcript.pdf
+my_resume/
+
+# Python
+.venv/
+.v/
+venv/
+__pycache__/
+*.pyc
+
+# Build output
+build/
+dist/
+release/
+*.spec
+
+# App data and test output
+out/
+*.sqlite3
+jobright_login.json

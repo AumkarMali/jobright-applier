@@ -1,0 +1,156 @@
+{
+ "address | {\"kind\": \"text\", \"question\": \"Street address\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "address | {\"kind\": \"text\", \"question\": \"ZIP code\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "aria_widgets | {\"kind\": \"one\", \"options\": [\"In a job\", \"Only at school\", \"Never\"], \"question\": \"How have you used C++?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "In a job",
+  "from": "Wrote C++ motor-control firmware for 40,000 pumps."
+ },
+ "aria_widgets | {\"kind\": \"several\", \"options\": [\"Java\", \"C++\", \"Go\", \"Python\"], \"question\": \"Which languages have you used at work?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": [
+   "C++",
+   "Python"
+  ],
+  "from": [
+   "Wrote C++ motor-control firmware for 40,000 pumps.",
+   "Built Python test tools that cut release testing from 3 days to 4 hours."
+  ]
+ },
+ "ashby | {\"kind\": \"one\", \"options\": [\"Yes\", \"No\"], \"question\": \"Have you shipped C++ firmware to customers?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "Yes",
+  "from": "Wrote C++ motor-control firmware for 40,000 pumps."
+ },
+ "follow_up | {\"kind\": \"one\", \"options\": [\"Yes\", \"No\"], \"question\": \"Have you worked with CAN bus?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "Yes",
+  "from": "- C, C++, Python, embedded Linux, CAN, SPI"
+ },
+ "follow_up | {\"kind\": \"text\", \"question\": \"Which languages did you write that firmware in?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "C++",
+  "from": "- Wrote C++ motor-control firmware for 40,000 pumps."
+ },
+ "formats | {\"kind\": \"text\", \"limit\": 90, \"question\": \"Tell us about your firmware work (90 characters at most)\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "I wrote the C++ motor-control firmware that runs in 40,000 pumps.",
+  "from": "- Wrote C++ motor-control firmware for 40,000 pumps."
+ },
+ "job_history | {\"hint\": \"MM/YYYY\", \"kind\": \"text\", \"question\": \"Start date\", \"required\": true, \"section\": \"Most recent job\"}": {
+  "answer": "06/2023",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "job_history | {\"kind\": \"text\", \"question\": \"Employer\", \"required\": true, \"section\": \"Most recent job\"}": {
+  "answer": "Acme Embedded",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "job_history | {\"kind\": \"text\", \"question\": \"Job title\", \"required\": true, \"section\": \"Most recent job\"}": {
+  "answer": "Firmware Engineer",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "lever | {\"hint\": \"Add a cover letter or anything else you want to share.\", \"kind\": \"text\", \"question\": \"Additional information\", \"required\": false, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "lever | {\"hint\": \"Type your response\", \"kind\": \"text\", \"question\": \"Describe your experience with motor control.\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "At Acme Embedded I write motor-control firmware in C++. It runs in 40,000 pumps. I also built Python test tools that cut release testing from 3 days to 4 hours.",
+  "from": [
+   "- Wrote C++ motor-control firmware for 40,000 pumps.",
+   "- Built Python test tools that cut release testing from 3 days to 4 hours."
+  ]
+ },
+ "lever | {\"kind\": \"several\", \"options\": [\"C++\", \"Python\", \"MATLAB\", \"Verilog\"], \"question\": \"Which of these have you used at work?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": [
+   "C++",
+   "Python"
+  ],
+  "from": [
+   "- Wrote C++ motor-control firmware for 40,000 pumps.",
+   "- Built Python test tools that cut release testing from 3 days to 4 hours."
+  ]
+ },
+ "lever | {\"kind\": \"text\", \"question\": \"Current company\", \"required\": false, \"section\": \"Submit your application\"}": {
+  "answer": "Acme Embedded",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "long_lists | {\"kind\": \"one\", \"options\": [\"High school or equivalent\", \"Associate's\", \"Bachelor's\", \"Master's\", \"Doctorate\"], \"question\": \"Highest level of education completed\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": "Bachelor's",
+  "from": "### University of Texas at Austin - BS, Computer Engineering (Aug. 2019 - May 2023)"
+ },
+ "near_miss | {\"kind\": \"one\", \"options\": [\"Yes\", \"No\"], \"question\": \"Do you need relocation assistance?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "near_miss | {\"kind\": \"text\", \"question\": \"Current salary\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "near_miss | {\"kind\": \"text\", \"question\": \"Your manager's email address\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "next_refuses | {\"hint\": \"Enter your phone number as 10 digits, numbers only.\", \"kind\": \"text\", \"question\": \"Phone\", \"refused\": \"Enter your phone number as 10 digits, numbers only.\", \"required\": true, \"section\": \"Firmware Engineer\", \"was\": \"512-555-0100\"}": {
+  "answer": "5125550100",
+  "from": "Phone: 512-555-0100"
+ },
+ "other_people | {\"kind\": \"text\", \"question\": \"Email\", \"required\": true, \"section\": \"Professional reference\"}": {
+  "answer": null,
+  "from": null
+ },
+ "other_people | {\"kind\": \"text\", \"question\": \"Full name\", \"required\": true, \"section\": \"Professional reference\"}": {
+  "answer": null,
+  "from": null
+ },
+ "other_people | {\"kind\": \"text\", \"question\": \"Phone\", \"required\": true, \"section\": \"Professional reference\"}": {
+  "answer": null,
+  "from": null
+ },
+ "rejected_once | {\"kind\": \"text\", \"question\": \"Phone\", \"refused\": \"Please include the country code, like +15551234567.\", \"required\": true, \"section\": \"Firmware Engineer\", \"was\": \"512-555-0100\"}": {
+  "answer": "+15125550100",
+  "from": "Phone: 512-555-0100"
+ },
+ "shadow | {\"kind\": \"text\", \"question\": \"Tell us about your motor control work\", \"required\": true, \"section\": \"Preliminary questions\"}": {
+  "answer": "I write motor-control firmware in C++ at Acme Embedded. It runs in 40,000 pumps.",
+  "from": "- Wrote C++ motor-control firmware for 40,000 pumps."
+ },
+ "skill_years | {\"kind\": \"text\", \"question\": \"How many years of experience do you have with Kubernetes?\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "tick_boxes | {\"kind\": \"several\", \"options\": [\"C++\", \"Java\", \"Python\"], \"question\": \"Which of these have you used at work? Tick all that apply.\", \"required\": true, \"section\": \"Firmware Engineer\"}": {
+  "answer": [
+   "C++",
+   "Python"
+  ],
+  "from": [
+   "- Wrote C++ motor-control firmware for 40,000 pumps.",
+   "- Built Python test tools that cut release testing from 3 days to 4 hours."
+  ]
+ },
+ "tick_boxes | {\"kind\": \"yes or no\", \"question\": \"I am a current Initech contractor\", \"required\": false, \"section\": \"Firmware Engineer\"}": {
+  "answer": null,
+  "from": null
+ },
+ "toast | {\"system\": \"A job application form was just sent. From the page text, say whether\\nit went th\", \"user\": \"PAGE ADDRESS: https://initech.test/\\n\\nPAGE TEXT:\\n\\nYou are all set, Jane. Our team will read this within a week.\\n\\n...\\n\\nYou are all set, Jane. Our team will read this within a week.\\n\"}": "{\"result\": \"sent\", \"evidence\": \"You are all set, Jane. Our team will read this within a week.\"}",
+ "workday | {\"hint\": \"MM\", \"kind\": \"text\", \"limit\": 2, \"question\": \"Month\", \"required\": true, \"section\": \"Work Experience 1 > From\"}": {
+  "answer": "06",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "workday | {\"hint\": \"YYYY\", \"kind\": \"text\", \"limit\": 4, \"question\": \"Year\", \"required\": true, \"section\": \"Work Experience 1 > From\"}": {
+  "answer": "2023",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "workday | {\"kind\": \"text\", \"question\": \"Company\", \"required\": true, \"section\": \"Work Experience 1\"}": {
+  "answer": "Acme Embedded",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "workday | {\"kind\": \"text\", \"question\": \"Job Title\", \"required\": true, \"section\": \"Work Experience 1\"}": {
+  "answer": "Firmware Engineer",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ },
+ "workday | {\"kind\": \"yes or no\", \"question\": \"I currently work here\", \"required\": false, \"section\": \"Work Experience 1\"}": {
+  "answer": "Yes",
+  "from": "### Acme Embedded - Firmware Engineer, Austin (June 2023 - Present)"
+ }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Example ATS - Application Form (fixture)</title>
+<style>
+  body { font-family: sans-serif; max-width: 720px; margin: 2rem auto; }
+  .field { margin-bottom: 1rem; }
+  label { display: block; font-weight: 600; margin-bottom: 2px; }
+  input, select, textarea { width: 100%; padding: 6px; }
+  fieldset { margin-bottom: 1rem; }
+</style>
+</head>
+<body>
+<h1>Apply - Senior Developer at ExampleCorp</h1>
+<p>Local fixture used only by the smoke test. Never contacts a real site.</p>
+
+<form id="application" action="#" method="post" onsubmit="return false;">
+  <div class="field">
+    <label for="first_name">First name</label>
+    <input id="first_name" name="first_name" type="text" required>
+  </div>
+  <div class="field">
+    <label for="last_name">Last name</label>
+    <input id="last_name" name="last_name" type="text" required>
+  </div>
+  <div class="field">
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" required>
+  </div>
+  <div class="field">
+    <label for="phone">Phone number</label>
+    <input id="phone" name="phone" type="tel">
+  </div>
+  <div class="field">
+    <label for="linkedin">LinkedIn profile URL</label>
+    <input id="linkedin" name="linkedin" type="url">
+  </div>
+  <div class="field">
+    <label for="years">Years of professional experience</label>
+    <input id="years" name="years" type="number" required>
+  </div>
+  <div class="field">
+    <label for="auth_select">Are you legally authorized to work in the United States?</label>
+    <select id="auth_select" name="auth" required>
+      <option value="">Please select</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+    </select>
+  </div>
+  <fieldset class="field">
+    <legend>Will you now or in the future require sponsorship?</legend>
+    <label><input type="radio" name="sponsor" value="yes"> Yes</label>
+    <label><input type="radio" name="sponsor" value="no"> No</label>
+  </fieldset>
+  <div class="field">
+    <label for="relocation">Willing to relocate?</label>
+    <select id="relocation" name="relocation">
+      <option value="">Please select</option>
+      <option value="yes">Yes</option>
+      <option value="no">No</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="why">Why do you want to work at ExampleCorp?</label>
+    <textarea id="why" name="why" rows="4" required></textarea>
+  </div>
+  <div class="field">
+    <label for="resume_file">Upload resume (PDF)</label>
+    <input id="resume_file" name="resume_file" type="file" accept=".pdf,.doc,.docx" required>
+  </div>
+  <div class="field">
+    <label>
+      <input id="consent" name="consent" type="checkbox" required>
+      I agree to the privacy policy and consent to processing of my data
+    </label>
+  </div>
+  <div class="field">
+    <label>
+      <input id="marketing" name="marketing" type="checkbox">
+      Send me job alerts and marketing emails
+    </label>
+  </div>
+  <!-- hidden + disabled controls that the engine must ignore -->
+  <input type="hidden" name="csrf" value="x">
+  <input type="text" name="office_only" value="" disabled>
+  <button type="submit" id="submit_btn">Submit Application</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,5 @@
+playwright>=1.59
+python-dotenv>=1.0.1
+platformdirs>=4.3.6
+requests>=2.32.3
+pypdf>=5.0
